@@ -4,6 +4,7 @@ We are using ROS Indigo. This version of ROS only works on Ubuntu 14.04 (or vari
 
 # Installing ROS with the pre-written script
 
+Follow the instructions in the current software project repository and execute the [setup.sh](https://raw.githubusercontent.com/uvic-auvic/RedHerring/master/configuration/setup.sh) script.
 
 # Installing ROS from the Command-Line
 
