@@ -1,0 +1,29 @@
+There are many different communication mechanisms that ROS provides, but we only use about 4 of them.
+
+# Node-to-Node via Publishers/Subscribers
+
+Topics are a construct of ROS, which can be likened to billboards. Someone is responsible for positing information on there (a publisher) and in return someone will read it (a subscriber). This is best used for a continuous data stream, like a video-feed.
+
+`insert e.g. here`
+
+# Node-to-Node via Service/Clients
+
+Service calls are similar to topics except that the the service is responsible for some kind of action, such as adjusting the proportional gain of a PID loop. The client is the part of the code which requests for the service to perform said action.
+
+`insert e.g here`
+
+# ROS Messages
+
+Ros Messages are text files which will generate C++ source code. This source code contains a boilerplate data class which can be used to send data from one ROS node to another.
+
+`insert e.g. here`
+
+# Parameter Server
+
+The parameter server allows parameters to be passed in before each ROS node starts and also for parameters to be shared between nodes.
+
+`insert e.g. here`
+
+# Node-to-Node across machines
+
+ROS provides a mechanism for accessing topics and making service calls across machines, connected over a network. As long as each machine has a unique IP address, your ROS nodes on one machine will be able to communicate with ROS nodes on another machine.
