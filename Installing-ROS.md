@@ -33,3 +33,7 @@ Install ROS
 `rosdep update`
 
 `sudo apt-get install -y python-rosinstall`
+
+# External Links
+
+http://wiki.ros.org/indigo/Installation/Ubuntu
