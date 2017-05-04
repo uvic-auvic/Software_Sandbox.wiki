@@ -14,4 +14,8 @@ If there are any new packages that need to be installed as part of the project, 
 
 # Installing Packages from Source
 
-to be continued...
+Setup your library as a catking package, using the CMakeLists.txt to specify the targets of the libraries compilation and exported headers. Then they can be imported by any package using the catkin tools.
+
+# Using 3rd Party Libraries 
+
+...soon 
