@@ -26,3 +26,6 @@ The next 3 tags are mandatory as well and are specific to your project.
 - `<build_depend>` are the packages that your project needs in order to compile.
 - `<run_depend>` are the packages that your project needs at runtime
 
+# External Links
+
+http://wiki.ros.org/catkin/CMakeLists.txt
