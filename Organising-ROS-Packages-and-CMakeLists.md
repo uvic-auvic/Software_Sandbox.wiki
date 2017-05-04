@@ -16,3 +16,13 @@ Within the package directory it is common to have a `src` and `include` director
 - `include_directories(${catkin_INCLUDE_DIRS} ...)` are the directories that should be included when the project is built
 - `add_executable(exec_name src/file1.cpp src/file2.cpp include/file3.h)` is what actually will build the executable file. Add all the relevant source and header files here.
 - `target_link_libraries(exec_name ${catkin_LIBRARIES} ${some_LIBRARIES})` is how we specify which libraries (from find_package) need to be dynamically linked with the executable.
+
+# Package.xml Contents
+
+Everything is containted within the `<package>` tags. The `<name>`,`<version>`,`<description>`,`<maintainer>`,`<license>` tags contain boilerplate project information and are mandatory.
+
+The next 3 tags are mandatory as well and are specific to your project.
+- `<buildtool_depend>` is the buildtool we will be using. Leave this as is
+- `<build_depend>` are the packages that your project needs in order to compile.
+- `<run_depend>` are the packages that your project needs at runtime
+
