@@ -11,3 +11,7 @@ All you need to do is find out what ROS names the package, for example OpenCV is
 The main AUVic project contains a script called [package-setup.sh](https://github.com/asinha94/RedHerring/blob/master/configuration/package-setup.sh) which automatically installs packages listed in [ros-packages.list](https://github.com/asinha94/RedHerring/blob/master/configuration/ros-packages.list).The script automatically adds the ros-indigo part so omit it.
 
 If there are any new packages that need to be installed as part of the project, add them to the [ros-packages.list](https://github.com/asinha94/RedHerring/blob/master/configuration/ros-packages.list) file.
+
+# Installing Packages from Source
+
+to be continued...
