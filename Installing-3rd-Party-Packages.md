@@ -2,7 +2,7 @@ Desktop-ROS comes with many packages by default, but we may need to install some
 
 # Installing via apt-get
 
-All you need to do is find out what ROS names the package, for example OpenCV is names vision-opencv. The `apt-get` package name is ros-indigo-vision-opencv. This can be download through apt-get normally. Replace the second term (indigo) with whatever ROS distribution you happen to be using (Jade, Kinetic etc...).
+All you need to do is find out what ROS names the package, for example OpenCV is packaged as vision-opencv. The `apt-get` package name is ros-indigo-vision-opencv. This can be download through apt-get normally. Replace the second term (indigo) with whatever ROS distribution you happen to be using (Jade, Kinetic etc...).
 
 `sudo apt-get install ros-indigo-vision-opencv`
 
