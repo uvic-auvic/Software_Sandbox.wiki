@@ -34,3 +34,9 @@ catkin_create_pkg your_package std_msgs roscpp rospy
 cd workspace_name/src
 catkin_make
 ```
+
+# External Links
+
+http://wiki.ros.org/catkin/Tutorials/create_a_workspace
+
+http://wiki.ros.org/ROS/Tutorials/CreatingPackage
