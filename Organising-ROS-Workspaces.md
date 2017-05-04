@@ -4,9 +4,9 @@ Every project is placed into it's own workspace, with multiple package within ea
 
 ```
 workspace
-  ---package
-  ---package
-  ---package
+ -package
+ -package
+ -package
 ```
 
 # Creating a workspace
