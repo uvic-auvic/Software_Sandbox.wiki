@@ -36,4 +36,4 @@ To launch this launchfile, sure the setup.bash is sourced, then execute with the
 roslaunch filename.launch
 ```
 
-Take a more detailed look [here](https://github.com/uvic-auvic/Software_Sandbox/ros/src/launchfiles) at the  way we use launchfiles to launch our project.
+Take a more detailed look [here](https://github.com/uvic-auvic/Software_Sandbox/tree/master/ros/src/launchfiles) at the  way we use launchfiles to launch our project.
