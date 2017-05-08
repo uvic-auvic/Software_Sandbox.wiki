@@ -10,6 +10,26 @@ rosrun takes a variable number of arguments. The first argument is the package n
 
 For each process, you will need to open a new terminal window, which makes rosrun undesirable, especially for an autonomous system.
 
-# Using Roslaunch
+# Roslaunch
+As covered before, roslaunch is an alternative to manually setting up a roscore and executing the packages you want through the shell.
+Instead we will be using launchfiles, which are markup files. Launchfiles allow us to specify which packages we want to to start, as well as failure conditions, such as whether the system should shutdown in case of node failure.
 
-# Roslaunch Files
+# Package Launchfile
+
+Each package (or executable) has it's own launchfile, which is responsible for providing default parameters into the node at runtime.
+
+```
+<launch>
+  <!--Set an argument that we might want to use-->
+  <arg name="argName" default="defaultValue"/>
+  
+  <node name="AnyName" pkg="pkgName" type="executableName" required="true">
+  </node>
+  
+</launch>
+```
+
+- The node tag is how we specifiy which executable we want to run.
+- The required property on the end of the node is optional, which will default to false if not present. If it is set to true, then the entire roscore and all other running nodes will shutdown in the event that this node shutsdowns, sucessfully or unsucessfully.
+
+Take a more detailed look [here](https://github.com/uvic-auvic/Software_Sandbox/ros/src/launchfiles) at the  way we use launchfiles to launch our project.
