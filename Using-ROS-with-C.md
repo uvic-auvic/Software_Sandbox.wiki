@@ -27,3 +27,15 @@ Take a look at a sample piece of code [here](https://github.com/uvic-auvic/Softw
 # Node-to-Node across machines
 
 ROS provides a mechanism for accessing topics and making service calls across machines, connected over a network. As long as each machine has a unique IP address, your ROS nodes on one machine will be able to communicate with ROS nodes on another machine.
+
+On each machine that is running, execute [this script](https://github.com/uvic-auvic/RedHerring/blob/master/ros/env.sh). If your machine is not the host then you need to pass the IP of the ROS master as an argument to the script.
+
+```
+# Executing as a local process, no arguments
+. ./env.sh
+
+# Executing as a remote process, add the ROS master IP
+. ./env.sh 192.168.0.20 # or whatever the IP is
+```
+
+It is also possible to enable a launchfile to remotely execute a node on another machine. For this to work the username/password of the remote machine will have to be hardcoded into the launchfile 
