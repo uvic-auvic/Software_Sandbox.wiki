@@ -12,11 +12,11 @@ Service calls are similar to topics except that the the service is responsible f
 
 [Read an example here](https://github.com/uvic-auvic/Software_Sandbox/tree/master/ros/src/services)
 
-# ROS Messages
+# ROS Msg and Srv files
 
 Ros Messages are text files which will generate C++ source code. This source code contains a boilerplate data class which can be used to send data from one ROS node to another.
 
-`insert e.g. here`
+[Read an example here](https://github.com/uvic-auvic/Software_Sandbox/tree/master/ros/src/msg)
 
 # Parameter Server
 
