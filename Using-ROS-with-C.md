@@ -10,7 +10,7 @@ Topics are a construct of ROS, which can be likened to billboards. Someone is re
 
 Service calls are similar to topics except that the the service is responsible for some kind of action, such as adjusting the proportional gain of a PID loop. The client is the part of the code which requests for the service to perform said action.
 
-`insert e.g here`
+[Read an example here](https://github.com/uvic-auvic/Software_Sandbox/tree/master/ros/src/services)
 
 # ROS Messages
 
