@@ -22,7 +22,7 @@ Ros Messages are text files which will generate C++ source code. This source cod
 
 The parameter server allows parameters to be passed in before each ROS node starts and also for parameters to be shared between nodes.
 
-`insert e.g. here`
+Take a look at a sample piece of code [here](https://github.com/uvic-auvic/Software_Sandbox/tree/master/ros/src/launchfile/publisher.cpp) which makes use of the Parameter server. It might also be helpful to take a look at the [Roslaunch section too](https://github.com/uvic-auvic/Software_Sandbox/wiki/Executing-ROS-packages-and-using-Roslaunch), particularly the bit on launchfiles.
 
 # Node-to-Node across machines
 
