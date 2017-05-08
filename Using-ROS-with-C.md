@@ -4,7 +4,7 @@ There are many different communication mechanisms that ROS provides, but we only
 
 Topics are a construct of ROS, which can be likened to billboards. Someone is responsible for positing information on there (a publisher) and in return someone will read it (a subscriber). This is best used for a continuous data stream, like a video-feed.
 
-[Example](https://github.com/uvic-auvic/Software_Sandbox/tree/master/ros/src/topic)
+[Read an example here](https://github.com/uvic-auvic/Software_Sandbox/tree/master/ros/src/topic)
 
 # Node-to-Node via Service/Clients
 
