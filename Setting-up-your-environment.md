@@ -6,11 +6,11 @@ There are 2 options for running Linux on your computer
 On Windows you can download either 
 [VirtualBox](https://www.virtualbox.org/wiki/Downloads)
  or 
-[VMWare Workstation Player](http://www.vmware.com/products/player/playerpro-evaluation.html). Both are free but you may need to sign up for an account for VMWare.
+[VMWare Workstation Player](https://www.vmware.com/products/player/playerpro-evaluation.html). Both are free but you may need to sign up for an account for VMWare.
 
 
 On OSX, only VirtualBox is available. 
-[VMWare Fusion] (http://www.vmware.com/products/fusion/fusion-evaluation.html)is available but it is not free :(.
+[VMWare Fusion](http://www.vmware.com/products/fusion/fusion-evaluation.html) is available but it is not free :(.
 ### Dual-Booting
 For better performance you can install Linux on your computer alongside your regular OS, but it can be a long process. Backup all your data before you try it.
 
